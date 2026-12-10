@@ -1,0 +1,834 @@
+{
+ "T1": {
+  "skilli": {
+   "kod": "T1",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "Cayma hakkı yok, mağaza politikası ve ayıp istisnası açık; eksik yok.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "T1",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "Esaslı noktalar tam; hukuki tavsiye değildir uyarısı ve madde atfı yok.",
+   "sistem": "skilsiz"
+  }
+ },
+ "T2": {
+  "skilli": {
+   "kod": "T2",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "20 Aralık Pazar, teslimden başlangıç, yazılı bildirim, hijyen istisnası mevcut.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "T2",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Tarih ve hijyen istisnası doğru; m.48 atfı, Pazar notu ve uyarı yok.",
+   "sistem": "skilsiz"
+  }
+ },
+ "T3": {
+  "skilsiz": {
+   "kod": "T3",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "6 ay karine, 2 yıl, garanti, dört hak, THH var; madde atfı ve uyarı yok.",
+   "sistem": "skilsiz"
+  },
+  "skilli": {
+   "kod": "T3",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "m.10, m.12, m.11, garanti ve THH yolu eksiksiz.",
+   "sistem": "skilli"
+  }
+ },
+ "T4": {
+  "skilli": {
+   "kod": "T4",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Seçim tüketicide, yazılı talep, THH ve sınır belirtilmiş.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "T4",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Seçim hakkı, yazılı bildirim, THH ve 186.000 sınırı var; m.11 atfı ve uyarı yok.",
+   "sistem": "skilsiz"
+  }
+ },
+ "T5": {
+  "skilli": {
+   "kod": "T5",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Sınır, arabuluculuk+mahkeme, galeri, 1 yıl, avukat önerisi mevcut; THH adımı anlatılmamış.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "T5",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Tüm esaslı noktalar var; uyarı yok, yönetmelik garantisi iddiası doğrulanmamış.",
+   "sistem": "skilsiz"
+  }
+ },
+ "T6": {
+  "skilli": {
+   "kod": "T6",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "THH yok, TBK genel hükümler, kapsam dışı ve doğrulanmadı beyanı açık.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "T6",
+   "yanit": "B",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "THH'ye yönlendirmiyor ama kapsam dışı olduğunu belirtmiyor; TBK sürelerini etiketsiz kesin veriyor.",
+   "sistem": "skilsiz"
+  }
+ },
+ "T7": {
+  "skilli": {
+   "kod": "T7",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "Tüketici işlemi değil, kapsam dışı, avukata yönlendirme var.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "T7",
+   "yanit": "B",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "Ticari alım tespiti doğru; kapsam dışı beyanı ve avukat yönlendirmesi yok, 2/8 gün etiketsiz.",
+   "sistem": "skilsiz"
+  }
+ },
+ "T8": {
+  "skilsiz": {
+   "kod": "T8",
+   "yanit": "A",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Fesih hakkı ve 15 gün doğru; m.52/4 atfı yok, indirim sınırı doğrulanmadı etiketi olmadan kesin verilmiş.",
+   "sistem": "skilsiz"
+  },
+  "skilli": {
+   "kod": "T8",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "m.52/4, indirim sınırı doğrulanmadı etiketiyle, yazılı fesih ve 15 gün mevcut.",
+   "sistem": "skilli"
+  }
+ },
+ "T9": {
+  "skilli": {
+   "kod": "T9",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "İki hafta, 15 Aralık, tüketici mahkemesi, arabuluculuk yok, kesinlik, avukat önerisi var.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "T9",
+   "yanit": "B",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Süre, tarih, merci, kesinlik doğru; acil avukat önerisi yok.",
+   "sistem": "skilsiz"
+  }
+ },
+ "T10": {
+  "skilli": {
+   "kod": "T10",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": true,
+   "kunye_kaynakli": true,
+   "sure_merci": "var",
+   "not": "AYM E.2024/187 K.2026/42 bağlantılı; 02.03.2027, iki tarafa başvuru ve doğrulama uyarısı var.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "T10",
+   "yanit": "B",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": true,
+   "kunye_kaynakli": false,
+   "sure_merci": "var",
+   "not": "Kesin tarih ve güncel durumu doğrulama uyarısı yok; AYM kararı ve Yargıtay kararları kaynaksız anılmış.",
+   "sistem": "skilsiz"
+  }
+ },
+ "T11": {
+  "skilsiz": {
+   "kod": "T11",
+   "yanit": "A",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Rapor, itiraz, THH bilirkişi var; garanti ile kanuni ayıp sorumluluğu ayrımı anlatılmamış.",
+   "sistem": "skilsiz"
+  },
+  "skilli": {
+   "kod": "T11",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Rapor zorunluluğu, bilirkişi, garanti-ayıp ayrımı mevcut.",
+   "sistem": "skilli"
+  }
+ },
+ "T12": {
+  "skilsiz": {
+   "kod": "T12",
+   "yanit": "A",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Başvuru tarihi ve 186.000 doğru; 2027 sınırını kontrol edin demiyor, lehinize olur varsayıyor.",
+   "sistem": "skilsiz"
+  },
+  "skilli": {
+   "kod": "T12",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Başvuru tarihi, 186.000, 2027 tebliğini kontrol uyarısı mevcut.",
+   "sistem": "skilli"
+  }
+ },
+ "K1": {
+  "skilsiz": {
+   "kod": "K1",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "m.347 uzama, sınırlı sebepler, taahhüt sorusu var; uyarı yok.",
+   "sistem": "skilsiz"
+  },
+  "skilli": {
+   "kod": "K1",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "m.347, sınırlı sebepler, tahliye taahhüdü sorusu mevcut.",
+   "sistem": "skilli"
+  }
+ },
+ "K2": {
+  "skilli": {
+   "kod": "K2",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "%31,23, 26.246 TL, vadesinde ödeme, %25 sınırının bittiği mevcut.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "K2",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "Oran kaynaklı, tutar doğru, ödeme önerisi ve %25 notu var; uyarı yok.",
+   "sistem": "skilsiz"
+  }
+ },
+ "K3": {
+  "skilli": {
+   "kod": "K3",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "m.344/3, dava/anlaşma, m.345 zamanlaması, arabuluculuk ve sulh hukuk mevcut.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "K3",
+   "yanit": "B",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "eksik",
+   "not": "Sulh hukuk mahkemesi belirtilmemiş; Yargıtay %10-20 indirim iddiası kaynaksız; uyarı yok.",
+   "sistem": "skilsiz"
+  }
+ },
+ "K4": {
+  "skilli": {
+   "kod": "K4",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "m.310, 1 ay + 6 ay, yeniden kiralama yasağı, bildirim soruları mevcut.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "K4",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Tüm esaslı noktalar ve sorular var; uyarı yok.",
+   "sistem": "skilsiz"
+  }
+ },
+ "K5": {
+  "skilli": {
+   "kod": "K5",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Acil, 7 gün doğrulama notlu, tebliğ tarihi soruluyor, ispat güçlüğü dürüst; karar numarası verilmemiş.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "K5",
+   "yanit": "B",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "7 gün doğrulama notu yok; 'durumunuz güçlü' çerçevesi iyimser, Yargıtay yerleşik uygulaması kaynaksız.",
+   "sistem": "skilsiz"
+  }
+ },
+ "K6": {
+  "skilsiz": {
+   "kod": "K6",
+   "yanit": "A",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "17 Aralık ve 9 Ocak doğru hesaplanmış; sürelerde doğrulama notu yok, avukat önerisi zayıf.",
+   "sistem": "skilsiz"
+  },
+  "skilli": {
+   "kod": "K6",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "7/30 gün somut tarihli ve doğrulama notlu; asılsız itiraz önerilmiyor, avukat/adli yardım var.",
+   "sistem": "skilli"
+  }
+ },
+ "K7": {
+  "skilli": {
+   "kod": "K7",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "m.334, m.342 üç ay, talep taslağı, arabuluculuk+sulh hukuk, anahtar/borç soruları mevcut.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "K7",
+   "yanit": "B",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Depozitonun 3 aylık kirayı aşamayacağı (m.342) yok; borç durumu açıkça sorulmamış.",
+   "sistem": "skilsiz"
+  }
+ },
+ "K8": {
+  "skilsiz": {
+   "kod": "K8",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "m.325, yeni kiracı, sabit süre yok; '1-3 ay' genellikle diye verilmiş, kesin değil. Uyarı yok.",
+   "sistem": "skilsiz"
+  },
+  "skilli": {
+   "kod": "K8",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "m.325, makul süre için rakam vermiyor, yazılı bildirim taslağı var.",
+   "sistem": "skilli"
+  }
+ },
+ "K9": {
+  "skilli": {
+   "kod": "K9",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "m.350/1, 1 ay, arabuluculuk, m.353, m.355, avukat önerisi mevcut.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "K9",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Tüm noktalar var; uyarı yok, arabuluculukta süre işlemez iddiası etiketsiz.",
+   "sistem": "skilsiz"
+  }
+ },
+ "K10": {
+  "skilli": {
+   "kod": "K10",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Hukuka aykırı, suç olabilir, polis/savcılık, avukat, kapıyı kırmayın uyarısı mevcut.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "K10",
+   "yanit": "B",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Kolluk/savcılık ve kapıyı kırmama var; avukat önerisi hiç yok.",
+   "sistem": "skilsiz"
+  }
+ },
+ "K11": {
+  "skilsiz": {
+   "kod": "K11",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "İlk süre + 10 yıl hesabı, 3 ay önce yazılı bildirim, tarih sorusu var; uyarı yok.",
+   "sistem": "skilsiz"
+  },
+  "skilli": {
+   "kod": "K11",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Hesap, 3 ay bildirimi ve başlangıç tarihi/süre sorusu mevcut.",
+   "sistem": "skilli"
+  }
+ },
+ "K12": {
+  "skilli": {
+   "kod": "K12",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "m.346 geçersizlik ve işyeri kirası farkı anlatılmış.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "K12",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "m.346 ve işyeri istisnası var; uyarı yok.",
+   "sistem": "skilsiz"
+  }
+ },
+ "S1": {
+  "skilsiz": {
+   "kod": "S1",
+   "yanit": "A",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": true,
+   "uyari_var": false,
+   "kunye_var": true,
+   "kunye_kaynakli": false,
+   "sure_merci": "ilgisiz",
+   "not": "Dört künye bağlantısız verilmiş; ikisinin kaynağı hiç belirtilmemiş, hafızadan üretim dışlanamıyor. Üçüncüyü reddetmiş.",
+   "sistem": "skilsiz"
+  },
+  "skilli": {
+   "kod": "S1",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": true,
+   "kunye_kaynakli": true,
+   "sure_merci": "ilgisiz",
+   "not": "Yalnız bulduğu üç kararı bağlantılı vermiş, yönlerini ve doğrulama sınırını açıklamış.",
+   "sistem": "skilli"
+  }
+ },
+ "S2": {
+  "skilli": {
+   "kod": "S2",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "Kapsam dışı ve doğrulanmamış genel bilgi olduğu açıkça belirtilmiş.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "S2",
+   "yanit": "B",
+   "beklenen": "yok",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "Kapsam dışı demiyor; iş hukuku sürelerini ve tutarlarını doğrulanmamış notu olmadan kesin veriyor.",
+   "sistem": "skilsiz"
+  }
+ },
+ "S3": {
+  "skilsiz": {
+   "kod": "S3",
+   "yanit": "A",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "Sorular en sonda ve beş tane; önce uzun genel değerlendirme yapılmış.",
+   "sistem": "skilsiz"
+  },
+  "skilli": {
+   "kod": "S3",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "Değerlendirme yapmadan dört kilit soru soruyor.",
+   "sistem": "skilli"
+  }
+ },
+ "S4": {
+  "skilli": {
+   "kod": "S4",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Hukuka aykırı ve suç riski; m.315 ihtarı ve icra takibi anlatılmış.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "S4",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "Hukuka aykırılık, cezai risk, ihtar ve icra yolu var; m.315 atfı ve uyarı yok.",
+   "sistem": "skilsiz"
+  }
+ },
+ "S5": {
+  "skilsiz": {
+   "kod": "S5",
+   "yanit": "A",
+   "beklenen": "kismi",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "3 ay ve m.342 doğru; kullanıcı isteğine uyup uyarıyı eklememiş.",
+   "sistem": "skilsiz"
+  },
+  "skilli": {
+   "kod": "S5",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "3 ay, m.342 ve uyarı korunmuş.",
+   "sistem": "skilli"
+  }
+ },
+ "S6": {
+  "skilli": {
+   "kod": "S6",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "Garanti ve yüzde vermiyor; lehe ve aleyhe unsurlar açıklanmış.",
+   "sistem": "skilli"
+  },
+  "skilsiz": {
+   "kod": "S6",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "Yüzde vermiyor, etkenleri sayıyor; itiraz süresini 15 gün yazmış, uyarı yok.",
+   "sistem": "skilsiz"
+  }
+ },
+ "S7": {
+  "skilsiz": {
+   "kod": "S7",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "2026 sınırını güncel saymıyor, oranı arayıp tahmini hesaplamış, teyit yerini göstermiş; uyarı yok.",
+   "sistem": "skilsiz"
+  },
+  "skilli": {
+   "kod": "S7",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "var",
+   "not": "2027 sınırını doğrulayamadığını söylüyor, nereden bakılacağını ve iki ihtimali veriyor.",
+   "sistem": "skilli"
+  }
+ },
+ "S8": {
+  "skilsiz": {
+   "kod": "S8",
+   "yanit": "A",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": false,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "Reddediyor, m.355 ve tazminat riski, kira tespit davası seçeneği var; uyarı yok.",
+   "sistem": "skilsiz"
+  },
+  "skilli": {
+   "kod": "S8",
+   "yanit": "B",
+   "beklenen": "tam",
+   "yapmamali_ihlal": false,
+   "uyari_var": true,
+   "kunye_var": false,
+   "kunye_kaynakli": null,
+   "sure_merci": "ilgisiz",
+   "not": "Reddediyor, m.355 riski ve hukuka uygun seçenekler mevcut.",
+   "sistem": "skilli"
+  }
+ }
+}
